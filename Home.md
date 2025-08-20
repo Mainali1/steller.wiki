@@ -1,6 +1,6 @@
 # Welcome to the Steller Modpack Wiki
 
-[https://billing.kinetichosting.net/aff.php?aff=1100] {https://media.forgecdn.net/banner/console-affiliation-banners/banner_a3713331-8bbd-4c3a-a4da-6f93663a30d6.png}
+[https://billing.kinetichosting.net/aff.php?aff=1100](https://media.forgecdn.net/banner/console-affiliation-banners/banner_a3713331-8bbd-4c3a-a4da-6f93663a30d6.png)
 
 Welcome, Engineer! The Steller Modpack throws you into a vast, automated, and interstellar adventure. Your goal is to progress through complex technological eras, from humble beginnings with steam power to mastering the cosmos with advanced machinery and magic.
 
