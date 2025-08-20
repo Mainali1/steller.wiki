@@ -54,4 +54,4 @@ Steller integrates many mods, but your journey will heavily revolve around these
     *   [Modified Recipes](Gameplay-Guides/Modified-Recipes)
 *   **FAQ & Troubleshooting** [FAQ]
     *   [Questions](FAQ-&-Troubleshooting/Questions)
-    *   [Troubleshooting](steller/issues)
+    *   [Troubleshooting](https://github.com/Mainali1/steller/issues)
