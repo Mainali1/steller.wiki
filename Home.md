@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here’s a polished <strong>starter page</strong> for your modpack wiki, inspired by the layout and tone of the "Steller: The Rise of the Kingdom" page on CurseForge (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>) and adapted from the structure of your GitHub repository (<a href="https://github.com/Mainali1/steller" title="GitHub - Mainali1/steller: source code and wiki for my modpack steller rise of the kingdom">GitHub</a>). Feel free to tweak names, configurations, or wording to better fit your modpack’s unique identity.</p>
-<hr>
+<!--StartFragment--><html><head></head><body><p>
 <h1>Steller: The Rise of the Kingdom Wiki</h1>
 <p>Welcome to the official wiki for <strong>Steller: The Rise of the Kingdom</strong>, an immersive RPG-themed Minecraft modpack rich in lore, mechanics, and adventure. Explore this wiki to dive deeper into gameplay, story, and development!</p>
 <hr>
