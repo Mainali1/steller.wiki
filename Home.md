@@ -19,7 +19,7 @@ This wiki is your primary guide to understanding the mechanics, progression, and
 Steller is a large pack. For the best experience, please follow these instructions:
 
 *   **Launcher:** We strongly recommend using **Prism Launcher** or **MultiMC** for the best control and stability.
-*   **Allocated RAM:** You must allocate **at least 8GB (8192 MB)** of RAM to Minecraft. 10-12GB is ideal for heavier late-game bases.
+*   **Allocated RAM:** You must allocate **at least 5GB (5192 MB)** of RAM to Minecraft. 8-10GB is ideal for heavier late-game bases.
     *   *How to allocate more RAM: In your launcher's settings, look for "Java Settings" or "Memory" and increase the maximum RAM allocation.*
 *   **Java:** Use the latest **Java 17** JDK from [Adoptium (Temurin)](https://adoptium.net/). Do not use outdated versions of Java.
 *   **Java Arguments:** These can significantly improve performance. Add these to your JVM arguments in the launcher's settings:
