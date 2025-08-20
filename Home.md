@@ -1,181 +1,34 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>
-<h1>Steller: The Rise of the Kingdom Wiki</h1>
-<p>Welcome to the official wiki for <strong>Steller: The Rise of the Kingdom</strong>, an immersive RPG-themed Minecraft modpack rich in lore, mechanics, and adventure. Explore this wiki to dive deeper into gameplay, story, and development!</p>
-<hr>
-<h2>Overview</h2>
-<p><strong>Steller: The Rise of the Kingdom</strong> invites players on an epic journey to build a thriving kingdom among mystical landscapes, encountering unique systems and challenges along the way. With over 140 quests and rich world-building, this modpack blends survival, city-building, exploration, and RPG progression into a cohesive experience. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-<hr>
-<h2>Key Features</h2>
-<ul>
-<li>
-<p><strong>Engaging Narrative</strong><br>
-Build a flourishing city—but don't stop there. Raid dungeons, hunt monsters, loot relics, or start a peaceful homestead. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Gameplay Mechanics</strong></p>
-<ul>
-<li>
-<p><strong>Thirst System</strong> – Stay hydrated or risk dire consequences.</p>
-</li>
-<li>
-<p><strong>Food Spoilage</strong> – Manage your food carefully; it won’t last forever.</p>
-</li>
-<li>
-<p><strong>Temperature Mechanics</strong> – Survive extreme climates by preparing accordingly. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Shop &amp; Currency System</strong><br>
-Engage with a unique economy inspired by Numatics and Project E. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Vibrant World &amp; Mobs</strong><br>
-Explore a world filled with new structures and wildlife—delightful allies and dangerous foes await. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Visual &amp; QoL Enhancements</strong><br>
-A medieval-style resource pack and various enhancements make your experience more immersive and user-friendly. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Questbook &amp; Guidebook</strong><br>
-Navigate your journey with embedded books that provide quests, blueprints, and tips. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Starting Gear</strong><br>
-Begin with essential armor, tools, and the powerful Transmutation Table to jump-start your adventure. (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-</ul>
-<hr>
-<h2>Development &amp; Updates</h2>
-<ul>
-<li>
-<p><strong>Created</strong>: October 20, 2024</p>
-</li>
-<li>
-<p><strong>Latest Release</strong>: Version <em>steller 1.20.1-2.5</em> for Minecraft 1.20.1 (updated August 12–13, 2025) (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Mod Loaders</strong>: Forge (Minecraft 1.19.2 and 1.20.1) (<a href="https://www.curseforge.com/minecraft/modpacks/steller" title="Steller: The Rise of the Kingdom - Minecraft Modpacks - CurseForge">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Categories</strong>: Exploration, Adventure &amp; RPG, Multiplayer, Combat / PvP, Vanilla+ (<a href="https://www.curseforge.com/minecraft/modpacks/steller" title="Steller: The Rise of the Kingdom - Minecraft Modpacks - CurseForge">CurseForge</a>)</p>
-</li>
-</ul>
-<hr>
-<h2>Quick Links</h2>
-<ul>
-<li>
-<p><strong>Download &amp; Files</strong> – Access modpack files and server builds directly from CurseForge (see main files and recent updates). (<a href="https://www.curseforge.com/minecraft/modpacks/steller" title="Steller: The Rise of the Kingdom - Minecraft Modpacks - CurseForge">CurseForge</a>)</p>
-</li>
-<li>
-<p><strong>Wiki &amp; Code Repository</strong> – Explore the source code, guides, and documentation on GitHub: <em>Mainali1/steller</em> (<a href="https://github.com/Mainali1/steller" title="GitHub - Mainali1/steller: source code and wiki for my modpack steller rise of the kingdom">GitHub</a>)</p>
-</li>
-<li>
-<p><strong>Community &amp; Support</strong> – Looking for playtesters and contributors? Join our Discord! (Be sure to disable placables and replay mods before connecting.) (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</li>
-</ul>
-<hr>
-<h2>Navigation &amp; Page Topics</h2>
+Welcome to the Steller Wiki!
+Welcome, traveler, to the official wiki for Steller, a lightweight, exploration, and tech-focused modpack for Minecraft. This wiki is your central hub for all information about the pack, from taking your first steps in a new world to mastering the final frontiers of space and technology.
 
-Section | Description
--- | --
-Installation & Setup | Step-by-step guide for players and server admins.
-Crafting & Starting Gear | Overview of starter tools, armor, and essentials.
-Quests & Guidebook | Walkthroughs, blueprints, and helpful hints.
-Mechanics Explained | Detailed explanations for thirst, temperature, food spoilage, and more.
-Economy & Shops | How the currency works and where to trade.
-World & Mobs | Locations of points of interest and mob behavior.
-Advanced Tips & Builds | Strategies for expanding your city or optimizing play.
-Contributing & Modding | How to contribute on GitHub or submit bug reports.
+What is Steller?
+Steller is a carefully curated modpack designed to deliver a breathtaking technology and space exploration experience without compromising performance. It blends major content mods like Ad Astra, Mekanism, and Create with a selection of magic and quality-of-life additions to create a smooth, engaging, and cohesive adventure. Whether you're an engineer designing complex factories, an intrepid explorer charting distant worlds, or a sorcerer dabbling in arcane arts, Steller has a path for you.
 
+Our goal is to provide a vanilla-plus-like experience that feels like a natural extension of the core game. We guide you from your first steps in the world to building a galactic empire, all while running smoothly on a wide range of hardware.
 
-<hr>
-<h2>Note from the Creator</h2>
-<blockquote>
-<p><em>“This is my first venture into creating a modpack, and I genuinely hope you enjoy the experience it offers. It may seem daunting at first, but the more you explore, the more rewarding it becomes. Thanks for playing!”</em> (<a href="https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com" title="Steller: The Rise of the Kingdom - Minecraft Modpacks">CurseForge</a>)</p>
-</blockquote>
-<hr>
-<p>Feel free to tweak or expand on any section as your modpack and community evolve. Let me know if you'd like help drafting specific wiki pages like quest documentation, mechanic deep-dives, or command references!</p></body></html><!--EndFragment-->
-</body>
-</html>Here’s a polished **starter page** for your modpack wiki, inspired by the layout and tone of the "Steller: The Rise of the Kingdom" page on CurseForge ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1]) and adapted from the structure of your GitHub repository ([[GitHub](https://github.com/Mainali1/steller)][2]). Feel free to tweak names, configurations, or wording to better fit your modpack’s unique identity.
+Key Features
+Explore the Cosmos: Journey to new planets and moons with Ad Astra. Design and build your own rockets, construct orbital space stations, and establish planetary bases to survive hostile alien atmospheres and uncover extraterrestrial secrets.
 
----
+Master Technology: Dive into the deep and powerful systems of Mekanism to create sprawling, automated factories. You can build everything from simple ore-doubling machines to complex digital miners and fusion reactors that generate immense power.
 
-# Steller: The Rise of the Kingdom Wiki
+Engineer with Style: Use the dynamic, kinetic power of Create to build intricate contraptions and beautiful, moving structures. Automate farming, construct elaborate sorting systems with conveyor belts, or build massive, functional windmills and water wheels that bring your base to life.
 
-Welcome to the official wiki for **Steller: The Rise of the Kingdom**, an immersive RPG-themed Minecraft modpack rich in lore, mechanics, and adventure. Explore this wiki to dive deeper into gameplay, story, and development!
+A Touch of Magic: Explore subtle magic systems that supplement your technological journey. These mods provide useful tools and abilities that complement your engineering and exploration efforts without overshadowing the core tech focus.
 
----
+Optimized Performance: Enjoy a smooth, low-lag experience. The mod list has been hand-picked and configured with performance-enhancing mods to ensure stability, even with large-scale factories and exploration.
 
-## Overview
+Questing (Coming Soon!): A planned questline will guide you through the major mods, providing clear goals and rewarding you for your progress as you achieve your interstellar goals.
 
-**Steller: The Rise of the Kingdom** invites players on an epic journey to build a thriving kingdom among mystical landscapes, encountering unique systems and challenges along the way. With over 140 quests and rich world-building, this modpack blends survival, city-building, exploration, and RPG progression into a cohesive experience. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
+Getting Started
+New to the pack? Here’s a simple path to get you started on your journey:
 
----
+Survive and Thrive: Your first few days are key! Establish a secure base, create a sustainable food supply, and gather basic resources. Focus on mining essential materials like iron, copper, and zinc, as they are the building blocks for your first machines.
 
-## Key Features
+The Age of Industry: Begin your technological ascent. We recommend starting with Create to build automated resource processing for wood and stone, or diving into Mekanism to establish a robust power generation system with Heat Generators. This will power your future expansion.
 
-* **Engaging Narrative**
-  Build a flourishing city—but don't stop there. Raid dungeons, hunt monsters, loot relics, or start a peaceful homestead. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
+Reach for the Stars: Once you have a solid industrial base and a steady supply of steel, turn your attention to Ad Astra. Your first major goal will be to build a NASA Workbench, a rocket, and a launchpad to take your first monumental steps into the solar system.
 
-* **Gameplay Mechanics**
+Explore and Expand: The universe is yours to discover. Establish outposts on other worlds to gather rare materials like Desh and Ostrum. Use these new resources to unlock higher tiers of technology and continue your technological and magical progression toward the endgame.
 
-  * **Thirst System** – Stay hydrated or risk dire consequences.
-  * **Food Spoilage** – Manage your food carefully; it won’t last forever.
-  * **Temperature Mechanics** – Survive extreme climates by preparing accordingly. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
-* **Shop & Currency System**
-  Engage with a unique economy inspired by Numatics and Project E. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
-* **Vibrant World & Mobs**
-  Explore a world filled with new structures and wildlife—delightful allies and dangerous foes await. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
-* **Visual & QoL Enhancements**
-  A medieval-style resource pack and various enhancements make your experience more immersive and user-friendly. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
-* **Questbook & Guidebook**
-  Navigate your journey with embedded books that provide quests, blueprints, and tips. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
-* **Starting Gear**
-  Begin with essential armor, tools, and the powerful Transmutation Table to jump-start your adventure. ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
----
-
-## Development & Updates
-
-* **Created**: October 20, 2024
-* **Latest Release**: Version *steller 1.20.1-2.5* for Minecraft 1.20.1 (updated August 12–13, 2025) ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-* **Mod Loaders**: Forge (Minecraft 1.19.2 and 1.20.1) ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller)][3])
-* **Categories**: Exploration, Adventure & RPG, Multiplayer, Combat / PvP, Vanilla+ ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller)][3])
-
----
-
-## Quick Links
-
-* **Download & Files** – Access modpack files and server builds directly from CurseForge (see main files and recent updates). ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller)][3])
-* **Wiki & Code Repository** – Explore the source code, guides, and documentation on GitHub: *Mainali1/steller* ([[GitHub](https://github.com/Mainali1/steller)][2])
-* **Community & Support** – Looking for playtesters and contributors? Join our Discord! (Be sure to disable placables and replay mods before connecting.) ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
-
----
-
-## Navigation & Page Topics
-
-| Section                      | Description                                                             |
-| ---------------------------- | ----------------------------------------------------------------------- |
-| **Installation & Setup**     | Step-by-step guide for players and server admins.                       |
-| **Crafting & Starting Gear** | Overview of starter tools, armor, and essentials.                       |
-| **Quests & Guidebook**       | Walkthroughs, blueprints, and helpful hints.                            |
-| **Mechanics Explained**      | Detailed explanations for thirst, temperature, food spoilage, and more. |
-| **Economy & Shops**          | How the currency works and where to trade.                              |
-| **World & Mobs**             | Locations of points of interest and mob behavior.                       |
-| **Advanced Tips & Builds**   | Strategies for expanding your city or optimizing play.                  |
-| **Contributing & Modding**   | How to contribute on GitHub or submit bug reports.                      |
-
----
-
-## Note from the Creator
-
-> *“This is my first venture into creating a modpack, and I genuinely hope you enjoy the experience it offers. It may seem daunting at first, but the more you explore, the more rewarding it becomes. Thanks for playing!”* ([[CurseForge](https://www.curseforge.com/minecraft/modpacks/steller?utm_source=chatgpt.com)][1])
+How to Contribute
+This wiki is a community effort! If you find something missing, outdated, or incorrect, please feel free to contribute by editing pages or suggesting new content. Every contribution helps new players on their journey.
