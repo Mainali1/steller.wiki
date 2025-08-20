@@ -1,34 +1,69 @@
-Welcome to the Steller Wiki!
-Welcome, traveler, to the official wiki for Steller, a lightweight, exploration, and tech-focused modpack for Minecraft. This wiki is your central hub for all information about the pack, from taking your first steps in a new world to mastering the final frontiers of space and technology.
+Of course! Based on the references you provided, I can see that "Steller" is a tech-centric modpack with a focus on automation, progression, and performance. The wiki page should be welcoming, informative, and set the tone for the player's experience.
 
-What is Steller?
-Steller is a carefully curated modpack designed to deliver a breathtaking technology and space exploration experience without compromising performance. It blends major content mods like Ad Astra, Mekanism, and Create with a selection of magic and quality-of-life additions to create a smooth, engaging, and cohesive adventure. Whether you're an engineer designing complex factories, an intrepid explorer charting distant worlds, or a sorcerer dabbling in arcane arts, Steller has a path for you.
+Here is a complete starter page for your modpack's wiki, written in Markdown format so you can easily copy and paste it into GitHub, GitBook, or any other wiki platform.
 
-Our goal is to provide a vanilla-plus-like experience that feels like a natural extension of the core game. We guide you from your first steps in the world to building a galactic empire, all while running smoothly on a wide range of hardware.
+---
 
-Key Features
-Explore the Cosmos: Journey to new planets and moons with Ad Astra. Design and build your own rockets, construct orbital space stations, and establish planetary bases to survive hostile alien atmospheres and uncover extraterrestrial secrets.
+# Welcome to the Steller Modpack Wiki
 
-Master Technology: Dive into the deep and powerful systems of Mekanism to create sprawling, automated factories. You can build everything from simple ore-doubling machines to complex digital miners and fusion reactors that generate immense power.
+![Steller Banner](https://github.com/Mainali1/steller/blob/main/steller%201.20.1%20dev.ico)
 
-Engineer with Style: Use the dynamic, kinetic power of Create to build intricate contraptions and beautiful, moving structures. Automate farming, construct elaborate sorting systems with conveyor belts, or build massive, functional windmills and water wheels that bring your base to life.
+Welcome, Engineer! The Steller Modpack throws you into a vast, automated, and interstellar adventure. Your goal is to progress through complex technological eras, from humble beginnings with steam power to mastering the cosmos with advanced machinery and magic.
 
-A Touch of Magic: Explore subtle magic systems that supplement your technological journey. These mods provide useful tools and abilities that complement your engineering and exploration efforts without overshadowing the core tech focus.
+This wiki is your primary guide to understanding the mechanics, progression, and secrets of Steller. Use the navigation sidebar (or table of contents below) to find your way.
 
-Optimized Performance: Enjoy a smooth, low-lag experience. The mod list has been hand-picked and configured with performance-enhancing mods to ensure stability, even with large-scale factories and exploration.
+> **⚠️ Important:** Steller is a **Expert-mode** pack. Progression is non-linear, challenging, and requires you to think across multiple mods. Recipes are heavily modified to create a seamless, integrated experience.
 
-Questing (Coming Soon!): A planned questline will guide you through the major mods, providing clear goals and rewarding you for your progress as you achieve your interstellar goals.
+## 🚀 Quick Start Guide
 
-Getting Started
-New to the pack? Here’s a simple path to get you started on your journey:
+### First Steps
 
-Survive and Thrive: Your first few days are key! Establish a secure base, create a sustainable food supply, and gather basic resources. Focus on mining essential materials like iron, copper, and zinc, as they are the building blocks for your first machines.
+1.  **The Guide Book:** As soon as you spawn, check your inventory for the **`The Guide Book`**. This in-game guidebook is your most important tool. It will introduce you to the pack's core concepts and initial goals.
+2.  **Initial Resources:** Punch trees, gather stone, and seek out a village if you can. Early resources like wood (for `Emc`) and a steady food source are critical.
+3.  **First Power:** Your first major milestone is generating steam power. Look into `Create` for early kinetic power or `Thermal` for your first electrical generation. The Guide book will guide you.
 
-The Age of Industry: Begin your technological ascent. We recommend starting with Create to build automated resource processing for wood and stone, or diving into Mekanism to establish a robust power generation system with Heat Generators. This will power your future expansion.
+### Performance & Installation
 
-Reach for the Stars: Once you have a solid industrial base and a steady supply of steel, turn your attention to Ad Astra. Your first major goal will be to build a NASA Workbench, a rocket, and a launchpad to take your first monumental steps into the solar system.
+Steller is a large pack. For the best experience, please follow these instructions:
 
-Explore and Expand: The universe is yours to discover. Establish outposts on other worlds to gather rare materials like Desh and Ostrum. Use these new resources to unlock higher tiers of technology and continue your technological and magical progression toward the endgame.
+*   **Launcher:** We strongly recommend using **Prism Launcher** or **MultiMC** for the best control and stability.
+*   **Allocated RAM:** You must allocate **at least 8GB (8192 MB)** of RAM to Minecraft. 10-12GB is ideal for heavier late-game bases.
+    *   *How to allocate more RAM: In your launcher's settings, look for "Java Settings" or "Memory" and increase the maximum RAM allocation.*
+*   **Java:** Use the latest **Java 17** JDK from [Adoptium (Temurin)](https://adoptium.net/). Do not use outdated versions of Java.
+*   **Java Arguments:** These can significantly improve performance. Add these to your JVM arguments in the launcher's settings:
+    ```bash
+    -XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+    ```
 
-How to Contribute
-This wiki is a community effort! If you find something missing, outdated, or incorrect, please feel free to contribute by editing pages or suggesting new content. Every contribution helps new players on their journey.
+### Essential Mods & Concepts
+
+Steller integrates many mods, but your journey will heavily revolve around these core pillars:
+
+*   **Create:** For elegant early-game kinetic machinery, automation, and contraptions.
+*   **Create crafts and addons:** Your entry into multiblock electrical generation and processing.
+*   **Thermal:** For mid-to-late game ore processing, power generation, and digital storage.
+*   **Project e:** The ultimate end-game solution for item and fluid storage and autocrafting.
+*   **Ars Nouveau:** Magical mods that are seamlessly integrated into the tech progression, offering unique utilities and powerful items.
+*   **FTB Quests:** Use your Questbook (default key: `[` or `]`) to track your progress and see specific goals and rewards.
+
+## 🔗 Useful Links & Support
+
+*   **Official Download:** [Steller on CurseForge](https://www.curseforge.com/minecraft/modpacks/steller)
+*   **Report Bugs & Issues:** [GitHub Issue Tracker](https://github.com/Mainali1/steller/issues)
+*   **Community & Discord:** *https://discord.gg/cYMfAeYwzg*
+
+## 📚 Table of Contents
+
+*   **Getting Started** (You are here)
+    *   [Tools and resources](Getting-Started/Tools and resources)
+    *   [Initial Power Generation](Getting-Started/Power-Generation)
+*   **Gameplay Guides**
+    *   [Progression Roadmap](Gameplay-Guides/Progression-Roadmap)
+    *   [Modified Recipes](Gameplay-Guides/Modified-Recipes)
+*   **FAQ & Troubleshooting** [FAQ]
+
+---
+
+*This wiki is a community project. You can help improve it by contributing on [GitHub](https://github.com/Mainali1/steller)!*
+
+---
