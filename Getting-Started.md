@@ -24,3 +24,7 @@
  2. Water
 
 > [Water](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) is naturally needed for you to survive. At the start you land with 5 bottles of clean water for you to drink but as those deplete you need to make additional water to drink. water collected from the water sources isn't advised to be directly drunk as it can cause a lot of bad effects. You are to boil the water in furnace and turn it into clean water to drink. if its hard for you to get water from sources, you can also get water from fruits and any juices you make. Additionally you can also craft canteen to save lot of water. (Note: If your thirst is too low, your vision starts getting blurry.)
+
+ 3. Temperature[Imported from Here](https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/temperature)
+
+> Being too cold or too hot will first give you harmful effects before slowly making you start to take damage and die. There are multiple modifiers that affect your temperature as well as ways to deal with it. https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/~gitbook/image?url=https%3A%2F%2F4043448968-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FsjXUrbKG01ElUj1OIuyc%252Fuploads%252FbYihsgcHa0bMVafHX9N3%252F1.png%3Falt%3Dmedia%26token%3Da31eedda-dc8a-4073-9087-e145e2e5e062&width=768&dpr=4&quality=100&sign=f0988dc9&sv=2
