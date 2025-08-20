@@ -1,12 +1,4 @@
-Of course! Based on the references you provided, I can see that "Steller" is a tech-centric modpack with a focus on automation, progression, and performance. The wiki page should be welcoming, informative, and set the tone for the player's experience.
-
-Here is a complete starter page for your modpack's wiki, written in Markdown format so you can easily copy and paste it into GitHub, GitBook, or any other wiki platform.
-
----
-
 # Welcome to the Steller Modpack Wiki
-
-![Steller Banner](https://github.com/Mainali1/steller/blob/main/steller%201.20.1%20dev.ico)
 
 Welcome, Engineer! The Steller Modpack throws you into a vast, automated, and interstellar adventure. Your goal is to progress through complex technological eras, from humble beginnings with steam power to mastering the cosmos with advanced machinery and magic.
 
