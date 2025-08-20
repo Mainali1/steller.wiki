@@ -30,3 +30,12 @@
 > Being too cold or too hot will first give you harmful effects before slowly making you start to take damage and die. There are multiple modifiers that affect your temperature as well as ways to deal with it. 
 <img width="753" height="835" alt="image" src="https://github.com/user-attachments/assets/39d20d29-3ca7-4cdb-a7e8-8a979663627c" /> 
 <img width="1517" height="416" alt="image" src="https://github.com/user-attachments/assets/f82eeabe-51ee-4a01-af15-124b342a87f6" />
+(Note: For more info visit [here](https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/temperature))
+
+ 4. Your Body [Imported from Here](https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/temperature)
+
+> Depending on how you take damage one of your limbs will be hurt. Every limb represent some of your health, lose one and your health bar will be reduced. If one of your limbs reaches critical low levels or its completely broken you will receive a debuff depending on the broken limb. You can break every limb without dying but it will greatly decrease your chances of survival.
+<img width="632" height="962" alt="image" src="https://github.com/user-attachments/assets/eef1bf11-aedb-4ebe-bffb-7ad93db43562" />
+ each fully broken limb will reduce your maximum health. However, you won’t die outright if your head or entire body is fully broken but it will severely impact your chances of survival, bringing you closer to certain death.
+<img width="673" height="606" alt="image" src="https://github.com/user-attachments/assets/c52f815d-ff08-4d3a-890e-d3dee3612121" />
+ (Note: for more info visit [here](https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/healing))
