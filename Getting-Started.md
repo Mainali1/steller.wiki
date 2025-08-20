@@ -14,3 +14,13 @@
 > This is one of the best tool and may even be the center of your mission. What it does is it lets you store anything inside of it which has emc value and adds it to the total value and lets you take it out as long as you have the emc amount avalable with you.
  7. Spur, Bevel, Sprocket, Cog, crown, Sun
 > These are the physical representation of the emc value. They can be used to buy and sell items or anything with other survivors as well as can be used to buy potion, food and items from the spacestation.
+
+# Food, Water, Temprature and your body
+
+ 1. Food
+
+> Since food naturally [Spoil](https://www.curseforge.com/minecraft/mc-mods/spoiled) you need to make sure not to stock up on them so they don't turn into spoiled food. you need to learn to ration it so it doesn't go bad which in itself makes the game difficult but also immersive and stops you from overstocking food. To make some things easier, most raw food like meats, vegetables, fruits etc have emc to be able to be duplicated while almost non of the cooked food have any emc. which makes that the player doesn't have to keep farming and wasting raw resources but has to be careful while cooking. to stop this  you can use [salt](https://www.curseforge.com/minecraft/mc-mods/salt) on any cooked food to stop it from spoiling. salt can be naturally found in caves but you can also boil water in cauldron with campfire below it to get salt. (Note: If your hunger is too low your vision starts going black and white.)
+
+ 2. Water
+
+> [Water](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) is naturally needed for you to survive. At the start you land with 5 bottles of clean water for you to drink but as those deplete you need to make additional water to drink. water collected from the water sources isn't advised to be directly drunk as it can cause a lot of bad effects. You are to boil the water in furnace and turn it into clean water to drink. if its hard for you to get water from sources, you can also get water from fruits and any juices you make. Additionally you can also craft canteen to save lot of water. (Note: If your thirst is too low, your vision starts getting blurry.)
