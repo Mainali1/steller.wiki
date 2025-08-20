@@ -27,4 +27,5 @@
 
  3. Temperature[Imported from Here](https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/temperature)
 
-> Being too cold or too hot will first give you harmful effects before slowly making you start to take damage and die. There are multiple modifiers that affect your temperature as well as ways to deal with it. https://minecraft-legendary-edition.gitbook.io/minecraft-legendary-edition/~gitbook/image?url=https%3A%2F%2F4043448968-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FsjXUrbKG01ElUj1OIuyc%252Fuploads%252FbYihsgcHa0bMVafHX9N3%252F1.png%3Falt%3Dmedia%26token%3Da31eedda-dc8a-4073-9087-e145e2e5e062&width=768&dpr=4&quality=100&sign=f0988dc9&sv=2
+> Being too cold or too hot will first give you harmful effects before slowly making you start to take damage and die. There are multiple modifiers that affect your temperature as well as ways to deal with it. 
+<img width="753" height="835" alt="image" src="https://github.com/user-attachments/assets/39d20d29-3ca7-4cdb-a7e8-8a979663627c" />
