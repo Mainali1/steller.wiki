@@ -53,9 +53,5 @@ Steller integrates many mods, but your journey will heavily revolve around these
     *   [Progression Roadmap](Gameplay-Guides/Progression-Roadmap)
     *   [Modified Recipes](Gameplay-Guides/Modified-Recipes)
 *   **FAQ & Troubleshooting** [FAQ]
-
----
-
-*This wiki is a community project. You can help improve it by contributing on [GitHub](https://github.com/Mainali1/steller)!*
-
----
+    *   [Questions](FAQ-&-Troubleshooting/Questions)
+    *   [Troubleshooting](steller/issues)
