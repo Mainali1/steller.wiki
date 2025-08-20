@@ -1,7 +1,5 @@
 # Welcome to the Steller Modpack Wiki
 
-[https://billing.kinetichosting.net/aff.php?aff=1100](https://media.forgecdn.net/banner/console-affiliation-banners/banner_a3713331-8bbd-4c3a-a4da-6f93663a30d6.png)
-
 Welcome, Engineer! The Steller Modpack throws you into a vast, automated, and interstellar adventure. Your goal is to progress through complex technological eras, from humble beginnings with steam power to mastering the cosmos with advanced machinery and magic.
 
 This wiki is your primary guide to understanding the mechanics, progression, and secrets of Steller. Use the navigation sidebar (or table of contents below) to find your way.
@@ -44,7 +42,7 @@ Steller integrates many mods, but your journey will heavily revolve around these
 
 *   **Official Download:** [Steller on CurseForge](https://www.curseforge.com/minecraft/modpacks/steller)
 *   **Report Bugs & Issues:** [GitHub Issue Tracker](https://github.com/Mainali1/steller/issues)
-*   **Community & Discord:** *https://discord.gg/cYMfAeYwzg*
+*   **Community & Discord:** *[Join us](https://discord.gg/cYMfAeYwzg)*
 
 ## 📚 Table of Contents
 
