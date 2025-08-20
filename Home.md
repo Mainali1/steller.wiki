@@ -47,7 +47,7 @@ Steller integrates many mods, but your journey will heavily revolve around these
 ## 📚 Table of Contents
 
 *   **Getting Started** (You are here)
-    *   [Tools and resources](Getting-Started/Tools and resources)
+    *   [Tools and resources](Getting-Started/Tools-and-resources)
     *   [Initial Power Generation](Getting-Started/Power-Generation)
 *   **Gameplay Guides**
     *   [Progression Roadmap](Gameplay-Guides/Progression-Roadmap)
